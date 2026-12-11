@@ -1,6 +1,6 @@
+## Hi there 👋
 
-
-**Education & Honors:** Pursuing an Associate Degree in IT – Web & Software Development at Lakeshore College | Phi Theta Kappa Honor Society | Dean's List & President's List
+**Education & Honors:** Brandy Disher is pursuing an Associate Degree in IT – Web & Software Development at Lakeshore College | Phi Theta Kappa Honor Society | Dean's List & President's List
 
 <!--
 **BrandyMD/BrandyMD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
