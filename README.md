@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 **Education & Honors:** Pursuing an Associate Degree in IT – Web & Software Development at Lakeshore College | Phi Theta Kappa Honor Society | Dean's List & President's List
 
